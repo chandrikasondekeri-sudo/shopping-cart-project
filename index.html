@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chinnu's Mini Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">MiniStore</div>
+        <div class="cart-button">
+            🛒 Cart <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Welcome to MiniStore</h1>
+        <p>Discover amazing products at great prices.</p>
+    </section>
+
+    <main>
+        <h2>Our Products</h2>
+        <div id="product-list" class="product-grid"></div>
+
+        <section class="cart-section">
+            <h2>Shopping Cart</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <h3>Total: ₹<span id="total-price">0</span></h3>
+                <button id="checkout-btn">Proceed to Checkout</button>
+            </div>
+        </section>
+    </main>
+
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content">
+            <button id="close-modal" class="close-btn">×</button>
+            <h2>Checkout Preview</h2>
+            <div id="checkout-details"></div>
+            <h3>Grand Total: ₹<span id="checkout-total">0</span></h3>
+            <p class="note">This is a demo checkout. No payment will be processed.</p>
+            <button id="confirm-btn">Confirm Demo Order</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 MiniStore | Created with HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
